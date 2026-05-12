@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiz-TempleRun</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="title-bar"><span class="rainbow-text">Wiz-TempleRun</span></div>
+        <button id="settings-toggle" aria-label="Settings">⚙</button>
+        <div id="settings-panel">
+            <h3>Settings</h3>
+            <button class="mode-option" data-page="linear-gradient(to bottom, #87CEEB, #98FB98)" data-game="#f8f9fb">Light Mode</button>
+            <button class="mode-option" data-page="linear-gradient(to bottom, #0e1d3d, #07101f)" data-game="#131a2d">Dark Mode</button>
+            <button class="mode-option" data-page="linear-gradient(to bottom, #2d3b66, #0f1b2f)" data-game="#1f2740">Blue Mode</button>
+            <div id="character-section">
+                <h4>Characters</h4>
+                <div id="total-coins">Total Coins: 0</div>
+                <div class="character-item">
+                    <div class="character-name">Lady Runner</div>
+                    <div class="character-price">Price: 200 Coins</div>
+                    <button class="buy-btn" data-char="lady" data-price="200">BUY</button>
+                </div>
+                <div class="character-item">
+                    <div class="character-name">Green Giant Beast</div>
+                    <div class="character-price">Price: 350 Coins</div>
+                    <button class="buy-btn" data-char="giant" data-price="350">BUY</button>
+                </div>
+                <div class="character-item">
+                    <div class="character-name">Superman</div>
+                    <div class="character-price">Price: 500 Coins</div>
+                    <button class="buy-btn" data-char="superman" data-price="500">BUY</button>
+                </div>
+            </div>
+        </div>
+        <div id="watermark">LION AND EAGLES.WHIXZ</div>
+        <canvas id="game-canvas"></canvas>
+        <div id="ui">
+            <div id="score">Score: 0</div>
+            <div id="current-coins">Coins: 0</div>
+        </div>
+        <div id="controls-hint">Swipe or use arrow keys: left/right to change lane, up to jump, down to slide.</div>
+        <div id="footer">...Designed by Wisdom</div>
+        <div id="game-over">
+            <h2>Game Over</h2>
+            <p id="final-score">Score: 0</p>
+            <p id="high-score">High Score: 0</p>
+            <button id="restart-btn">Restart</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
